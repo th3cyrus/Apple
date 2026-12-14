@@ -1,6 +1,6 @@
 # U.S. Radio Directory for Primuse
 
-9,001 U.S. stream entries across 12 M3U subscriptions. Import each selected playlist into Primuse.
+9,097 U.S. stream entries across 12 M3U subscriptions. Import each selected playlist into Primuse.
 
 Sources include Radio Browser and selected broadcaster streams. Directory entries are not individually audio-decoded. The [curated U.S. playlist](../radio.m3u) is maintained separately.
 
@@ -8,15 +8,15 @@ Dedicated religious programming is excluded across all faiths. The generator fil
 
 | Subscription | Stations |
 |---|---:|
-| [U.S. Directory 01](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-01.m3u) | 762 |
-| [U.S. Directory 02](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-02.m3u) | 768 |
-| [U.S. Directory 03](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-03.m3u) | 744 |
-| [U.S. Directory 04](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-04.m3u) | 704 |
-| [U.S. Directory 05](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-05.m3u) | 738 |
-| [U.S. Directory 06](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-06.m3u) | 740 |
-| [U.S. Directory 07](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-07.m3u) | 726 |
-| [U.S. Directory 08](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-08.m3u) | 730 |
-| [U.S. Directory 09](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-09.m3u) | 758 |
-| [U.S. Directory 10](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-10.m3u) | 741 |
-| [U.S. Directory 11](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-11.m3u) | 782 |
-| [U.S. Directory 12](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-12.m3u) | 808 |
+| [U.S. Directory 01](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-01.m3u) | 771 |
+| [U.S. Directory 02](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-02.m3u) | 773 |
+| [U.S. Directory 03](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-03.m3u) | 753 |
+| [U.S. Directory 04](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-04.m3u) | 707 |
+| [U.S. Directory 05](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-05.m3u) | 744 |
+| [U.S. Directory 06](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-06.m3u) | 748 |
+| [U.S. Directory 07](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-07.m3u) | 732 |
+| [U.S. Directory 08](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-08.m3u) | 748 |
+| [U.S. Directory 09](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-09.m3u) | 770 |
+| [U.S. Directory 10](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-10.m3u) | 748 |
+| [U.S. Directory 11](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-11.m3u) | 791 |
+| [U.S. Directory 12](https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/us-12.m3u) | 812 |
