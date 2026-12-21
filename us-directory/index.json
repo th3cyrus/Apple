@@ -2,58 +2,58 @@
   "source": "Radio Browser: countrycode=US, lastcheckok=1",
   "scope": "Directory candidates, not individual audio playback verified",
   "transport": "HTTPS only",
-  "station_count": 9097,
+  "station_count": 9312,
   "health_policy": "checked within 30 days, no reported SSL error; unsigned HTTPS",
-  "generated_at_utc": "2026-12-14T21:20:51+00:00",
+  "generated_at_utc": "2026-12-21T12:07:48+00:00",
   "shard_count": 12,
   "shards": [
     {
       "file": "us-01.m3u",
-      "stations": 771
+      "stations": 789
     },
     {
       "file": "us-02.m3u",
-      "stations": 773
+      "stations": 794
     },
     {
       "file": "us-03.m3u",
-      "stations": 753
+      "stations": 766
     },
     {
       "file": "us-04.m3u",
-      "stations": 707
+      "stations": 726
     },
     {
       "file": "us-05.m3u",
-      "stations": 744
+      "stations": 761
     },
     {
       "file": "us-06.m3u",
-      "stations": 748
+      "stations": 769
     },
     {
       "file": "us-07.m3u",
-      "stations": 732
+      "stations": 746
     },
     {
       "file": "us-08.m3u",
-      "stations": 748
-    },
-    {
-      "file": "us-09.m3u",
       "stations": 770
     },
     {
+      "file": "us-09.m3u",
+      "stations": 785
+    },
+    {
       "file": "us-10.m3u",
-      "stations": 748
+      "stations": 768
     },
     {
       "file": "us-11.m3u",
-      "stations": 791
+      "stations": 808
     },
     {
       "file": "us-12.m3u",
-      "stations": 812
+      "stations": 830
     }
   ]
 }
