@@ -67,12 +67,20 @@ https://live.amperwave.net/manifest/saga-wqnyfmaac-ibc2
 https://live.amperwave.net/manifest/agmedia28-ksnifmaac-ibc3
 #EXTINF:-1 group-title="Country" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/country.jpg",The Legends of Classic Country
 https://salt-lake-server.myautodj.com:8012/stream
+#EXTINF:-1 group-title="Country" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/country.jpg",WBRO-LP The Bear 105.1 Waynesboro, Georgia
+https://s5.citrus3.com:8006/stream
 #EXTINF:-1 group-title="Country" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/country.jpg",WGEO 105.7 Georgetown, South Carolina
 https://ice9.securenetsystems.net:80/WGEO
+#EXTINF:-1 group-title="Country" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/country.jpg",WKRX 96.7 Roxboro, NC
+https://stream.surfernetwork.com/nnx8xmvfs36tv
 #EXTINF:-1 group-title="Country" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/country.jpg",WPTL Real Country 920
 https://ice8.securenetsystems.net/WPTL
+#EXTINF:-1 group-title="Country" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/country.jpg",WPYB 1130 AM Benson, NC
+https://ice24.securenetsystems.net/WPYB
 #EXTINF:-1 group-title="Country" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/country.jpg",WRGS 1370 AM / 94.5 FM - Rogersville, Tennessee
 https://streaming.live365.com/a04218
+#EXTINF:-1 group-title="Country" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/country.jpg",WXRL
+https://prod-3-238-183-118.amperwave.net/domebroadcasting-wxrlamaac-ibc2
 #EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",Beats Radio @ Zeta Tech Studios
 https://radio.zetatechstudios.com/listen/beats_radio__zeta_tech_studios/radio.mp3
 #EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",Chill Mode Radio (USA) 128k mp3
@@ -81,6 +89,8 @@ https://usa14.fastcast4u.com/proxy/chillmode?mp=/1
 https://radio.zetatechstudios.com/listen/electronic_radio__zeta_tech_studios/radio.mp3
 #EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",Hot 110.1 Fm Plus
 https://stream.zeno.fm/miw8qckesxnvv
+#EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",Indo Deep House Radio: Devotional trance
+https://radio.indodeephouse.com/listen/devotional.mp3
 #EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",Only Hits
 https://api.onlyhit.us/play
 #EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",Radio Viva
@@ -88,7 +98,7 @@ https://cast4.asurahosting.com/proxy/geo/stream
 #EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",Side Street Radio
 https://www.ophanim.net:8444/s/9780
 #EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",SomaFM Space Station Soma (128k AAC)
-https://ice6.somafm.com/spacestation-128-aac
+https://ice4.somafm.com/spacestation-128-aac
 #EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",The Beat - Dance Hits
 https://us2.maindigitalstream.com/ssl/7743
 #EXTINF:-1 group-title="Electronic & Dance" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/electronic-dance.jpg",The Indie Beat Radio - Electre Selecteh
@@ -101,8 +111,6 @@ https://usa11.fastcast4u.com/proxy/vipdance?mp=/;
 https://listen.openstream.co/7416/audio
 #EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",181.FM - Soul
 https://listen.181fm.com/181-soul_128k.mp3
-#EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",Ambrosia Denise Music Radio
-https://listen.nobexradio.com/station_ambrosiadenisemusicradio?ref=radiobrowser
 #EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",Big R Radio - Classic RnB
 https://bigrradio.cdnstream1.com/5194_128
 #EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",fubu radio
@@ -125,16 +133,10 @@ https://a10.asurahosting.com:7100/radio.mp3
 https://radio.zetatechstudios.com/listen/r_and_b_radio__zeta_tech_studios/radio.mp3
 #EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",Radio ACID - Everything Chill.
 https://stream.radioacid.com/stream
-#EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",Royale Rotation Radio
-https://listen.nobexradio.com/station_royalerotationradio?ref=radiobrowser
 #EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",SMR247Jams
 https://servidor39.brlogic.com:7148/live
-#EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",Ten Boy G Radio
-https://eu8.fastcast4u.com/proxy/tommygdoubleg/stream
 #EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",The Disco Palace
 https://broadcast.miami/proxy/thediscopalace?mp=/stream/;
-#EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",WERC-HD3 B106.5 Birmingham, AL
-https://stream.revma.ihrhls.com/zc6737
 #EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",WJBE 1040 AM - Jammin' 99.7 - Knoxville, Tennessee
 https://ice8.securenetsystems.net/WJBE
 #EXTINF:-1 group-title="Hip-Hop & R&B" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/hip-hop-r-b.jpg",WSDL 90.7 Rhythm & News
@@ -161,8 +163,6 @@ https://ice6.somafm.com/sonicuniverse-128-aac
 https://ice6.somafm.com/sonicuniverse-256-mp3
 #EXTINF:-1 group-title="Jazz & Blues" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/jazz-blues.jpg",Stolen Oligarch Gold
 https://a6.asurahosting.com:8860/radio.mp3
-#EXTINF:-1 group-title="Jazz & Blues" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/jazz-blues.jpg",The Oasis 103.7 FM New Mexico
-https://ice42.securenetsystems.net/KOAZAM
 #EXTINF:-1 group-title="Jazz & Blues" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/jazz-blues.jpg",WJON Weatherscan 24/7
 https://radio.wjonip.org/WJON-WSCN
 #EXTINF:-1 group-title="Jazz & Blues" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/jazz-blues.jpg",WRFG 89.3FM Atlanta, GA
@@ -171,8 +171,6 @@ https://s2.radio.co/s2133c4bad/listen
 https://radio.wtrip.org/radio/8000/radio.mp3
 #EXTINF:-1 group-title="Jazz & Blues" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/jazz-blues.jpg",XBOM Radio
 https://s6.autopo.st/proxy/mpnqfijh?mp=/stream
-#EXTINF:-1 group-title="Latin & Spanish" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/latin-spanish.jpg",KUNA La Ponderosa 96.7 Palm Springs
-https://ice5.securenetsystems.net/KUNA
 #EXTINF:-1 group-title="Latin & Spanish" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/latin-spanish.jpg",Latin Evolution Radio
 https://dj91.hostingnuclear.com/8006/stream
 #EXTINF:-1 group-title="Latin & Spanish" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/latin-spanish.jpg",Mia 92.1
@@ -231,8 +229,10 @@ https://streams.kcrw.com/news24_mp3
 https://archives.kdvs.org/stream
 #EXTINF:-1 group-title="News & Talk" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/news-talk.jpg",KFMB AM 760
 https://ample.revma.ihrhls.com/zc8528
+#EXTINF:-1 group-title="News & Talk" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/news-talk.jpg",KMOX St Louis
+https://live.amperwave.net/direct/audacy-kmoxfmaac-imc
 #EXTINF:-1 group-title="News & Talk" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/news-talk.jpg",KMXT-FM 100.1 Kodiak, AK
-https://18533.live.streamtheworld.com/KMXTFMAAC_SC
+https://17643.live.streamtheworld.com/KMXTFMAAC_SC
 #EXTINF:-1 group-title="News & Talk" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/news-talk.jpg",KRVM Public Radio
 https://c1865s644.fastserv.com/krvm_fm.mp3
 #EXTINF:-1 group-title="News & Talk" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/news-talk.jpg",KSCJ Talk Radio
@@ -409,6 +409,8 @@ https://ice25.securenetsystems.net/KTNF
 https://amazinggrace.us/listen/radio/stream.mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Ambazonia National Radio
 https://stream.zeno.fm/kvtb4b0yr0quv
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Ambrosia Denise Music Radio
+https://listen.nobexradio.com/station_ambrosiadenisemusicradio?ref=radiobrowser
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",America Matters Media
 https://ais-sa1.streamon.fm/7198_24k.aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Anacortes Music Project
@@ -419,8 +421,6 @@ https://stream.zeno.fm/gubl3q8o0wxvv
 https://usa.radioantennaweb.com/NewJersey
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Antenna Web New York
 https://usa.radioantennaweb.com/NewYork
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Antenna Web Tallahassee
-https://tinyurl.com/Antenna-Web-Tallahassee
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Antioch
 https://s6.yesstreaming.net:18000/listen
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",APR-HD3
@@ -437,8 +437,6 @@ https://app.sonicpanelradio.com/8598/stream
 https://ice8.securenetsystems.net/WKQH
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",B-sideradio
 https://stream.zeno.fm/go6tkphizwctv
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Bellarmine Radio
-https://thassos.cdnstream.com/proxy/bellarmi/stream
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Belén la Radio
 https://listen.radioking.com/radio/251593/stream/295978
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",BestNetRadio - The Mix
@@ -507,8 +505,6 @@ https://wgbh-live.streamguys1.com/Bach-8108-aac
 https://albireo.shoutca.st/tunein/starcrea.asx
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Croozin' Radio
 https://listen.radioking.com/radio/702425/stream/767750
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Cupido New York
-https://noasrv.caster.fm:10030/stream
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Da Bomb FM 102.7
 https://pacificmedia.cdnstream1.com/2782_64.aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Dai Phat Thanh Viet Nam
@@ -539,6 +535,8 @@ https://ais-sa1.streamon.fm/7001_48k.aac
 https://streaming.live365.com/a57978
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Edloz Radio Network
 https://stream.zeno.fm/rd14anbz3tzuv
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",El Gallo 94.3 (WMPM Smithfield, NC)
+https://securenetg.com/listen/el_gallo_north_carolina/elgallonc.aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",El Zol 95.3
 https://liveaudio.lamusica.com/ORL_WPYO_icy?aw_0_1st_playerld=onlinetingfm
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Electric 94.9 FM
@@ -609,8 +607,6 @@ https://www.streamcontrol.net:8444/s/12260//
 https://radio.hearme.fm:8230/stream
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Hindsight Media Radio 103.5 FM
 https://streaming.live365.com/a04749
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Hits101 Radio
-https://sky.doscast.com/proxy/hits101radio/stream
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Hope Nation Radio
 https://streaming.live365.com/a75358
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Hot 103
@@ -725,8 +721,6 @@ https://crystalout.surfernetwork.com:8001/KMRY_MP3
 https://stream.zeno.fm/igdgcemugrcvv
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",KNOX Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/KNOXAMAAC_SC
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",KNRV 1150 AM
-https://eu2.fastcast4u.com/proxy/julparra?mp=%2F%3B&1612637364396=
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",KNUV La Onda 1190 AM
 https://eu2.fastcast4u.com/proxy/julpar00?mp=/;
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",KNVC
@@ -749,6 +743,8 @@ https://streaming.live365.com/a80325
 https://live.amperwave.net/direct/powell-ksuxfmaac-ibc2
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",KTAL-LP
 https://ktal.broadcasttool.stream/stream
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",KUNA La Ponderosa 96.7 Palm Springs
+https://ice5.securenetsystems.net/KUNA
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Kungaloosh Radio
 https://visual.shoutca.st/stream/kungalooshradio
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",KURV Radio
@@ -955,6 +951,8 @@ https://streamer.radio.co/s002e35e3b/listen
 https://usa10.fastcast4u.com/radioeliteinternational
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Radio Essentiel
 https://usa19.fastcast4u.com:8380/?type=http&nocache=1732986301
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Radio Fiesta Mex
+https://a1.asurahosting.com:8850/radio.mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Radio Gambaru
 https://stream.zeno.fm/b3tz3g94vv8uv
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Radio Gemelas
@@ -1057,14 +1055,14 @@ https://streaming.radiostreamlive.com/radiorockon_devices
 https://c5.auracast.net/listen/romantic_radio/radio.mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Royal Dynasty Radio
 https://azura12.instainternet.com/listen/royal_dynasty_radio/radio.mp3
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Royale Rotation Radio
+https://listen.nobexradio.com/station_royalerotationradio?ref=radiobrowser
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Ruff Ryders Radio
 https://s9.citrus3.com:8150/stream
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Rythm86
 https://stream.rhythm86.net/stream/RHYTHM86
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Salsa Music with Raul Rosales
 https://cloudstream2032.conectarhosting.com/9472/stream
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Satelite FM NYC
-https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4471117_SC
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SAUCED RADIO
 https://listen.radioking.com/radio/637837/stream/700756
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Section 8 Recordings - 24/7 Dark DnB via @section8recs
@@ -1082,17 +1080,17 @@ https://ice6.somafm.com/bossa-128-aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SomaFM Chillits (128k AAC)
 https://ice4.somafm.com/chillits-128-aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SomaFM Groove Salad (64k AAC)
-https://ice6.somafm.com/groovesalad-64-aac
+https://ice4.somafm.com/groovesalad-64-aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SomaFM Groove Salad Classic (128k MP3)
 https://ice6.somafm.com/gsclassic-128-mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SomaFM Jolly Old Soul
-https://ice4.somafm.com/jollysoul-128-mp3
+https://ice6.somafm.com/jollysoul-128-mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SomaFM Secret Agent (128 AAC)
 https://ice4.somafm.com/secretagent-128-aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SomaFM Suburbs of Goa (128k AAC)
-https://ice6.somafm.com/suburbsofgoa-128-aac
+https://ice4.somafm.com/suburbsofgoa-128-aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SomaFM ThistleRadio (64k AAC)
-https://ice2.somafm.com/thistle-64-aac
+https://ice4.somafm.com/thistle-64-aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SomaFM Tiki Time
 https://ice6.somafm.com/tikitime-128-aac
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SomaFM Vaporwaves (128k MP3)
@@ -1131,18 +1129,12 @@ https://live.amperwave.net/manifest/galaxy-wzunfmaac-hlsc1.m3u8
 https://playerservices.streamtheworld.com/api/livestream-redirect/WDEFFMAAC_SC
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Sunrise Radio Connecticut
 https://stream.zeno.fm/3mwxefcw0nhvv
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Super Hits 102.7
-https://live.amperwave.net//direct/alphacorporate-kytcfmaac-ibc4
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",SuperTalk Delta
 https://live.amperwave.net/manifest/telesouth-wtcdfmaac-imc1
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",sxoeyh31y-cp13
 https://ice5.somafm.com/defcon-128-mp3
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",T-95
-https://stream.rcs.revma.com/s75vq60w57uvv
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Technicolor Web of Sound
 https://streaming.live365.com/a01650
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Tejanos Unidos DFW
-https://s58.radiolize.com/radio/8050/radio.mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Tennessee Hott Radio
 https://stream.zeno.fm/c5ybq6k8dd0uv
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",TGN Radio Broadcasting
@@ -1247,12 +1239,16 @@ https://ice5.somafm.com/metal-128-mp3
 https://ice5.somafm.com/u80s-128-mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",v4k7h35
 https://ice4.somafm.com/xmasinfrisko-128-mp3
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",v4k7h36
+https://ice6.somafm.com/groovesalad-128-mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",v4k7h39
 https://ice6.somafm.com/spacestation-128-mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",v4k7h42
 https://ice6.somafm.com/sonicuniverse-128-mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Vashon Island Alerts 1650 AM - Vashon Island, Washington
 https://ice23.securenetsystems.net/VOV1650
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Vic and Sade - Old-time radio comedy (Stupid Potato)
+https://stupidpotato.com/vic-and-sade/live
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Victory Radio
 https://us1.streamingpulse.com/ssl/VictoryRadio
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Vintage Broadcast
@@ -1272,9 +1268,11 @@ https://stream.wbez.org/vocalo128
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Voice Corps
 https://audio-edge-qse4n.yyz.g.radiomast.io/cf04120f-69ce-4e6a-9f3f-45a6320194df
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WABF
-https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1797741608&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s26919&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g2723&aw_0_1st.class=sports&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.affiliateIds=a37777%2ca33296%2ca38045&aw_0_1st.bandId=1&delivery=1
+https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1798444796&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s26919&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g2723&aw_0_1st.class=sports&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.affiliateIds=a37777%2ca33296%2ca38045&aw_0_1st.bandId=1&delivery=1
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WALM - Old Time Radio
 https://icecast.walmradio.com:8443/otr
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Walt's Radio
+https://e20.yesstreaming.net/51243212
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WAWL Radio
 https://s32.myradiostream.com/:9204/listen.mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WBJC 91.5 FM - Baltimore
@@ -1307,6 +1305,8 @@ https://stream.zeno.fm/pusd5yz3tm0uv
 https://listen.wesufm.org/stream
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WFMW
 https://server01.nkstreaming.com:8102/stream
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",wfse
+https://ice5.securenetsystems.net/WFSE
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WGBH-WCRB Bach Channel
 https://audio.wgbh.org/Bach-8108
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WGSN-DB
@@ -1361,8 +1361,6 @@ https://wprb.streamguys1.com/listen.mp3
 https://wprk.broadcasttool.stream:80/stream
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WPSB 99.5 / WWOP 100.3 Ocean City Advisory Radio - Ocean City, Maryland
 https://ice6.securenetsystems.net:80/WPSBLP
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WRAS 88.5 Album 88 Atlanta, GA
-https://26423.live.streamtheworld.com/WRASFM.mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WRBH 88.3 FM Reading Radio
 https://phoebe.streamerr.co:3200/
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WRMC 91.1
@@ -1389,8 +1387,6 @@ https://war.streamguys1.com:7785/wuis.mp3?uuid=msderynu
 https://s2.mexside.net:7003/stream
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WUTC
 https://playerservices.streamtheworld.com/api/livestream-redirect/WUTCFM.mp3?uuid=ckyqhne4h
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WVKC Knox College, Galesburg, IL
-https://15723.live.streamtheworld.com/VKC.mp3
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WVVT-LP 94.7 Fireside Community Media Bristol, Vermont
 https://stream-289.surfernetwork.com/ffuaxtqriryuv
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WWJD Radio
@@ -1405,12 +1401,16 @@ https://crystalout.surfernetwork.com:8001/WXRB-FM_MP3
 https://playerservices.streamtheworld.com/api/livestream-redirect/WXXIAM.mp3?uuid=cle4qoja
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WYEP FM
 https://ais-sa3.cdnstream1.com/2557_128.aac/playlist.m3u8
-#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WYSO
-https://playerservices.streamtheworld.com/api/livestream-redirect/WYSOFM_SC
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WZPP 92.7
 https://aud1.sjamz.com/8132/stream
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",WZZA
 https://usa6.fastcast4u.com/proxy/nuwllssc?mp=%2F1
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",x3423p1
+https://ice4.somafm.com/dz2-128-mp3?n=x3423p1
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",x3423r4
+https://ice4.somafm.com/dz2-128-mp3?n=x3423r4
+#EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",x3423t1
+https://ice4.somafm.com/dz2-128-mp3?n=x3423t1
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",X98.5
 https://stream.rcs.revma.com/vpfyzecgz7uvv
 #EXTINF:-1 group-title="Other U.S. Radio" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/other-u-s-radio.jpg",Y-Not Radio
@@ -1439,8 +1439,6 @@ https://ec2.yesstreaming.net:3195/stream
 https://ice24.securenetsystems.net/KDAA
 #EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",105.9 KGBX
 https://stream.revma.ihrhls.com/zc1261
-#EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",106.9 The Eagle
-https://ice9.securenetsystems.net/KEGK
 #EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",181.FM - Power 181 (Top 40)
 https://listen.181fm.com/181-power_128k.mp3
 #EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",181.FM - The Office
@@ -1479,8 +1477,6 @@ https://stream.revma.ihrhls.com/zc193
 https://s5.radio.co/s16a1d562a/listen
 #EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",KTBT 92.1 The Beat
 https://stream.revma.ihrhls.com/zc1937/hls.m3u8
-#EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",Lewis Radio
-https://streaming.live365.com/a99780
 #EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",Magic 93.1
 https://ice66.securenetsystems.net/WBBK
 #EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",Off Peak Hours with Peikoff
@@ -1509,6 +1505,8 @@ https://stream.zeno.fm/3wcwy0cvfxhvv
 https://streaming.live365.com/b92108_128mp3
 #EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",US1 Radio
 https://ice42.securenetsystems.net/WWUS
+#EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",WERC-HD3 B106.5 Birmingham, AL
+https://stream.revma.ihrhls.com/zc6737
 #EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",WFHK 1430 AM 94.1 FM The River - Pell City, Alabama
 https://us2.maindigitalstream.com/ssl/WFHK
 #EXTINF:-1 group-title="Pop & Hits" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/pop-hits.jpg",WINY Radio
@@ -1575,6 +1573,8 @@ https://ice24.securenetsystems.net/ALT921?playSessionID=3DDA9AD0-E0B8-1B27-7EA35
 https://streaming.live365.com/a59335
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Array 107-Adult Rock
 https://streaming.live365.com/a32108
+#EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Boot Party Radio
+https://s34.myradiostream.com:17277/listen.mp3
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Cafe 80's
 https://streams.loudspeaker.org/listen/cafe-80s/channel_8
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Classic Hits 109
@@ -1593,6 +1593,8 @@ https://stream1.cprnetwork.org/cpr3_aac
 https://streaming.live365.com/a43897
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",KBAC 98.1 Radio Free Santa Fe
 https://audio-edge-3mayu.fra.h.radiomast.io/d2670c04-6508-4030-868e-8761e48e398d
+#EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",KBMF-LP 102.5 Butte, Montana
+https://local.kbmf.fm:8443/stream
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",KICR Indie Country Radio
 https://stream.zeno.fm/3gv9r7mx908uv
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",KIXP 102.3 - Eastsound, Orcas Island, Washington
@@ -1611,8 +1613,6 @@ https://kwcrstream.weber.edu:8443/kwcr
 https://us9.maindigitalstream.com/ssl/KXBX
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",New Release Underground
 https://stream.zeno.fm/reuzn5i4c6cuv
-#EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Q105.1 Rocks
-https://ice3.securenetsystems.net/KQWB
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Radio Onion Ring
 https://radio.onionring.rocks/radio/8000/onionring
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Radio Paradise Mellow Mix 64k AAC
@@ -1625,6 +1625,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/KHTQFMAAC_SC
 https://2radio.shoutcastservices.com/proxy/cocchi/stream
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Scott's Renegade Rock Radio
 https://streaming.live365.com/a48595
+#EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Soft Rock 98.9
+https://stream.revma.ihrhls.com/zc153/hls.m3u8
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Sprawl FM - RAVE | Hardcore, Breakbeat, Jungle, Acid
 https://sprawlfm.com/sprawl-rave
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",Sprawl FM - ZION | Reggae, Ragga Jungle, Dub
@@ -1645,8 +1647,6 @@ https://streaming.radio.co/s9f2323f0d/listen
 https://ice25.securenetsystems.net/WBUS
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",WCDB Albany 90.9 FM
 https://streams.wcdb.fm/stream
-#EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",WDVE 102.5 Pittsburgh, PA
-https://n3ea-e2.revma.ihrhls.com/zc2017
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",WJIB Memories Channel 720 AM - Boston, MA
 https://ice26.securenetsystems.net:80/WJIB
 #EXTINF:-1 group-title="Rock & Alternative" tvg-logo="https://raw.githubusercontent.com/th3cyrus/Apple/main/us-directory/Covers/rock-alternative.jpg",WLPZ 95.1 Leominster, Massachusetts
