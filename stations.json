@@ -55,7 +55,7 @@
     "homepage": "https://www.hot97.com/",
     "search": "HOT 97 WQHT",
     "manual_lock": false,
-    "fail_count": 0,
+    "fail_count": 1,
     "logo": "Covers/hot-97.jpg",
     "identity": {
       "aliases": [
@@ -67,7 +67,8 @@
       "band": "FM",
       "channel": "main",
       "search_term": "HOT 97"
-    }
+    },
+    "last_failure_counted_at": "2026-12-31T10:56:42+00:00"
   },
   {
     "id": "107-5-wbls",
@@ -78,7 +79,7 @@
     "homepage": "https://www.wbls.com/",
     "search": "WBLS",
     "manual_lock": false,
-    "fail_count": 0,
+    "fail_count": 1,
     "logo": "Covers/107-5-wbls.jpg",
     "identity": {
       "aliases": [
@@ -91,7 +92,8 @@
       "channel": "main",
       "search_term": "WBLS",
       "frequency": "107.5"
-    }
+    },
+    "last_failure_counted_at": "2026-12-31T10:56:42+00:00"
   },
   {
     "id": "hyfin",
